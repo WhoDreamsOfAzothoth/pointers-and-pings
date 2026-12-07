@@ -1,3 +1,11 @@
+### 14.0.1
+
+- Settings chooser checkboxes render again on v14 (Font Awesome 7)
+- Normal pings no longer pan other players' views; only GM force pings do
+- Force-ping hotkey now listens on its own input type
+- Ping duration setting is respected
+- Manifest now points at WhoDreamsOfAzothoth/pointers-and-pings
+
 ### 14.0.0 (BETA)
 
 - Update manifest json
