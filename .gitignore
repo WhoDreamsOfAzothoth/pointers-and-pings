@@ -120,3 +120,6 @@ foundry.js
 /package
 /.vite-cache
 /package-lock.json
+
+# local release zips
+/release
