@@ -170,7 +170,7 @@ export class Ping extends Pointer {
             this.timeline.pause();
           },
         },
-        this.pingDuration || 3,
+        this.data?.pingDuration || 3,
       );
 
       this.timeline.restart();

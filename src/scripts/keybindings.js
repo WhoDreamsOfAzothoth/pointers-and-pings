@@ -88,9 +88,9 @@ function removeListeners() {
 
   if (controls.force.event) {
     if (controls.force.event === "key") {
-      window.removeEventListener(`${controls.ping.event}down`, onForcePing);
+      window.removeEventListener(`${controls.force.event}down`, onForcePing);
     } else {
-      window.removeEventListener(`${controls.ping.event}down`, onForcePing);
+      window.removeEventListener(`${controls.force.event}down`, onForcePing);
     }
   }
 }
@@ -112,9 +112,9 @@ function addListeners() {
 
   if (controls.force.event) {
     if (controls.force.event === "key") {
-      window.addEventListener(`${controls.ping.event}down`, onForcePing);
+      window.addEventListener(`${controls.force.event}down`, onForcePing);
     } else {
-      window.addEventListener(`${controls.ping.event}down`, onForcePing);
+      window.addEventListener(`${controls.force.event}down`, onForcePing);
     }
   }
 }

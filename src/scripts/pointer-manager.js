@@ -50,8 +50,10 @@ export class PointerManager {
                 force: data.force,
                 scale: data.scale,
             });
-		// move canvas to pinged position
-		canvas.animatePan({x: data.position.x, y: data.position.y, scale: data.scale});
+            // Only a GM "force" ping moves other users' views
+            if (data.force) {
+                canvas.animatePan({ x: data.position.x, y: data.position.y, scale: data.scale });
+            }
         }
     }
 
